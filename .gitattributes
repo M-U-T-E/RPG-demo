@@ -9,3 +9,7 @@
 *.wav filter=lfs diff=lfs merge=lfs -text
 *.fbx filter=lfs diff=lfs merge=lfs -text
 *.obj filter=lfs diff=lfs merge=lfs -text
+
+# Keep README showcase media in regular Git so images/GIFs render reliably
+# without consuming Git LFS bandwidth on page views.
+media/** !filter !diff !merge -text

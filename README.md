@@ -8,24 +8,86 @@ A modular third-person/first-person **RPG prototype built entirely with Unreal E
 
 ## Showcase
 
-> *Demo video and screenshots coming soon.*
+### Demo Highlights
 
-### Demo Video
+> **[Watch / Download the Full Original Video (`media/rpg.mp4`, 2:35, 23.7 MB)](./media/rpg.mp4)** — full gameplay tour at original quality with audio (footsteps, river ambience, ability SFX, AI chase, all 4 abilities, water movement, and burning decals).
 
-<!-- Replace with your YouTube/MP4 link or drag-and-drop video on GitHub -->
-> _[ Placeholder — demo video will be added here ]_
-
-### Screenshots
-
-| Gameplay & Abilities | Aim System & Critical HP |
+| Pickups & Adversary AI Chase | Air Channel Jump Boost & Roll Landing |
 | :---: | :---: |
-| _[ Screenshot placeholder ]_ | _[ Screenshot placeholder ]_ |
+| ![Ability pickups and AI chase](./media/highlight_ai_pickups.gif) | ![Air channel jump boost and hard landing roll](./media/highlight_air_jump.gif) |
 
-| Inventory & Hotbar | AI, Water & Decals |
+| Torch Light & Critical HP Post-Process | Fireball Cast & Explosion |
 | :---: | :---: |
-| _[ Screenshot placeholder ]_ | _[ Screenshot placeholder ]_ |
+| ![Torch light inside the dark temple with Critical HP vignette](./media/highlight_torch_light.gif) | ![Fireball projectile cast and explosion](./media/highlight_fireball.gif) |
 
-<!-- Drop assets inside the ./media/ folder and reference them like: ![Fireball](./media/fireball.png) -->
+<p align="center">
+  <img src="./media/highlight_flamethrower_decals.gif" alt="Flamethrower spawning glowing burning decals" width="520" /><br />
+  <sub><b>Flamethrower &amp; Burning Decals</b> — continuous flame stream scorching grass into glowing charcoal decals with Critical HP vignette.</sub>
+</p>
+
+### Lost Map Creation Gallery (Sep – Dec 2023)
+
+Even though the original map files were later lost when 3D assets got corrupted, these screenshots preserve how the level evolved over three months — from early landscape blockout to the lush river garden and ancient colonnade temple.
+
+| Early Blockout (Sep 18) | Willow &amp; Hydrangea Path (Oct 14) | Spline River &amp; Colonnade (Dec 6) |
+| :---: | :---: | :---: |
+| ![Early landscape and pyramids blockout](./media/map_gallery/01_2023-09-18_182050.jpg) | ![Weeping willows over hydrangea path](./media/map_gallery/08_2023-10-14_113810.jpg) | ![Turquoise river leading to the colonnade](./media/map_gallery/26_2023-12-06_150347.jpg) |
+
+| Vaulted Temple Hallway (Nov 28) | Courtyard &amp; Red Cliffs (Dec 5) | Sunset Atmosphere (Dec 10) |
+| :---: | :---: | :---: |
+| ![Inside the vaulted stone colonnade hallway](./media/map_gallery/20_2023-11-28_222754.jpg) | ![Completed perimeter colonnade enclosing the garden](./media/map_gallery/23_2023-12-05_113635.jpg) | ![Sunset view over the valley and courtyard](./media/map_gallery/27_2023-12-10_152537.jpg) |
+
+<details>
+<summary><b>Browse full 27-photo chronological build log (Sep 18 → Dec 10, 2023)</b></summary>
+<br />
+
+#### Phase 1 — Terrain, Rocks &amp; First Foliage (September 2023)
+
+| Sep 18 — Landscape &amp; pyramids blockout | Sep 19 — Rocky cave opening | Sep 23 — Rock scatter &amp; wildflowers |
+| :---: | :---: | :---: |
+| ![Sep 18 landscape blockout](./media/map_gallery/01_2023-09-18_182050.jpg) | ![Sep 19 cave opening](./media/map_gallery/02_2023-09-19_171131.jpg) | ![Sep 23 rock scatter](./media/map_gallery/03_2023-09-23_143731.jpg) |
+
+| Sep 23 — Ground composition pass | Sep 27 — Stone bridge &amp; river foliage | |
+| :---: | :---: | :---: |
+| ![Sep 23 composition pass](./media/map_gallery/04_2023-09-23_165847.jpg) | ![Sep 27 bridge and foliage](./media/map_gallery/05_2023-09-27_235009.jpg) | |
+
+#### Phase 2 — Garden Paths, Pond &amp; Canyon Pass (October 2023)
+
+| Oct 12 — Gravel path through rocks | Oct 13 — Purple hydrangea flowerbeds | Oct 14 — Weeping willows overhang |
+| :---: | :---: | :---: |
+| ![Oct 12 gravel path](./media/map_gallery/06_2023-10-12_103708.jpg) | ![Oct 13 hydrangeas](./media/map_gallery/07_2023-10-13_205510.jpg) | ![Oct 14 weeping willows](./media/map_gallery/08_2023-10-14_113810.jpg) |
+
+| Oct 26 — Lily-pad pond &amp; central tree | Oct 26 — Willow walkway view | Oct 28 — Canyon pass &amp; stone well |
+| :---: | :---: | :---: |
+| ![Oct 26 lily-pad pond](./media/map_gallery/09_2023-10-26_154620.jpg) | ![Oct 26 willow walkway](./media/map_gallery/10_2023-10-26_154849.jpg) | ![Oct 28 canyon well](./media/map_gallery/11_2023-10-28_120748.jpg) |
+
+| Oct 28 — Pond canopy reflections | Oct 28 — Soft daylight garden curve | Oct 28 — Top-down canyon layout |
+| :---: | :---: | :---: |
+| ![Oct 28 pond reflections](./media/map_gallery/12_2023-10-28_120853.jpg) | ![Oct 28 garden curve](./media/map_gallery/13_2023-10-28_123413.jpg) | ![Oct 28 top-down canyon](./media/map_gallery/14_2023-10-28_142911.jpg) |
+
+#### Phase 3 — Cliffs, Lighting Tests &amp; Temple Architecture (Nov – Dec 2023)
+
+| Nov 7 — Approach to stone bridge | Nov 7 — Distant red cliffs vista | Nov 7 — Warm lighting test |
+| :---: | :---: | :---: |
+| ![Nov 7 bridge approach](./media/map_gallery/15_2023-11-07_140654.jpg) | ![Nov 7 red cliffs vista](./media/map_gallery/16_2023-11-07_210056.jpg) | ![Nov 7 warm lighting](./media/map_gallery/17_2023-11-07_235143.jpg) |
+
+| Nov 7 — Cool daylight test | Nov 22 — Modular temple kit test | Nov 28 — Vaulted stone hallway |
+| :---: | :---: | :---: |
+| ![Nov 7 cool lighting](./media/map_gallery/18_2023-11-07_235221.jpg) | ![Nov 22 modular temple kit](./media/map_gallery/19_2023-11-22_171112.jpg) | ![Nov 28 vaulted hallway](./media/map_gallery/20_2023-11-28_222754.jpg) |
+
+| Nov 28 — Arched colonnade shadows | Nov 28 — View from under the arches | Dec 5 — Full perimeter colonnade |
+| :---: | :---: | :---: |
+| ![Nov 28 colonnade shadows](./media/map_gallery/21_2023-11-28_223005.jpg) | ![Nov 28 arch view](./media/map_gallery/22_2023-11-28_224648.jpg) | ![Dec 5 perimeter colonnade](./media/map_gallery/23_2023-12-05_113635.jpg) |
+
+| Dec 5 — Terrace view over rocky arena | Dec 5 — Flowerbed garden overlook | Dec 6 — Turquoise river &amp; temple |
+| :---: | :---: | :---: |
+| ![Dec 5 terrace view](./media/map_gallery/24_2023-12-05_151001.jpg) | ![Dec 5 flowerbed overlook](./media/map_gallery/25_2023-12-05_164034.jpg) | ![Dec 6 turquoise river](./media/map_gallery/26_2023-12-06_150347.jpg) |
+
+| Dec 10 — Final sunset lighting test | | |
+| :---: | :---: | :---: |
+| ![Dec 10 sunset lighting](./media/map_gallery/27_2023-12-10_152537.jpg) | | |
+
+</details>
 
 ---
 
@@ -124,7 +186,7 @@ RPG-demo/
 │   ├── StarterContent/             # Only the 9 particle materials/textures referenced by Niagara VFX
 │   └── Characters/Mannequins/      # Manny/Quinn meshes, rigs, Mixamo animations, blendspaces, and enemy materials
 ├── docs/                           # Modular technical documentation
-├── media/                          # Reserved for showcase video and screenshots
+├── media/                          # Demo video (rpg.mp4), 5 highlight GIFs, and 27-photo lost map gallery (map_gallery/)
 ├── .gitattributes                  # Git LFS tracking for binary Unreal assets
 ├── .gitignore
 ├── LICENSE                         # MIT License (for original project Blueprints/docs)
